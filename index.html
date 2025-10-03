@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Responsive Online Study Website Design created by WIN CODER</title>
+
+    <!-- google fonts cdn link  -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- font awesome cdn link  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css">
+
+    <!-- custom css file link  -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  
+
+<!-- header section starts  -->
+
+<header>
+ 
+
+    <div id="menu" class="fas fa-bars"></div>
+
+    <a href="#" class="logo"><i class="fas fa-user-graduate"></i><strong>MIND</strong>blox</a>
+
+    <nav class="navbar">
+        <ul>
+            <li><a class="active" href="#home">home</a></li>
+            <li><a href="#about">about</a></li>
+            <li><a href="#course">course</a></li>
+            <li><a href="#teacher">team</a></li>
+	            <li><a href="#contact">contact</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<!-- header section ends -->
+
+</div>
+
+<!-- home section starts  -->
+
+<section class="home" id="home">
+
+    <h1><b>online education</b></h1>
+   <style>
+  .centered-text {
+    text-align: center;
+  }
+</style>
+
+<p class="centered-text">"Education: The Path to a Successful Future"</p>
+<p class="centered-text">"Prepare for Success, Educate Yourself"</p>
+    
+<a href="#course"><button class="btn">learn now</button></a>
+
+    <div class="shape"></div>
+
+</section>
+
+<!-- home section ends -->
+
+<!-- about section starts  -->
+
+<section class="about" id="about">
+
+    <div class="image">
+        <img src="images/about-img.svg" alt="">
+    </div>
+
+    <div class="content">
+        <h3>welcome to a world of learning</h3>
+        <p><b>1. Flexible Learning</b>
+Learn at your own pace, on your own schedule. Whether you're a student, professional, or lifelong learner — our platform fits around your lifestyle..</p>
+<p> <b>2. Affordable & Accessible</b>
+We believe education should be for everyone. Get access to high-quality learning without breaking the bank — anytime, anywhere.</p>
+<p> <b>3. Interactive & Engaging Courses</b>
+No more boring lectures! Enjoy videos, quizzes, assignments, and community support that make learning exciting and effective.</p>
+        
+
+
+
+
+<button onclick="toggleContent()" class="btn primary-btn">Learn More</button>
+
+<div id="moreContent" style="display: none; margin-top: 20px;">
+  <h3>why choose us?</h3>
+  <p>
+    With our platform, you can access high-quality, expert-led courses designed to boost your knowledge and skills.
+    Whether you're a beginner or a pro — we're here to help you grow.
+  </p><script>
+  function toggleContent() {
+    var content = document.getElementById("moreContent");
+    if (content.style.display === "none") {
+      content.style.display = "block";
+    } else {
+      content.style.display = "none";
+    }
+  }
+</script>
+
+</div>
+
+    </div>
+
+</section><script src="videoLinks.js"></script>
+
+<!-- about section ends -->
+
+<!-- course section starts  -->
+
+<section class="course" id="course">
+
+<h1 class="heading">Our popular courses</h1>
+
+<div class="box-container">
+
+<div class="box">
+<img src="images/frontend-web-development.jpg" alt="">
+<div class="content">
+ 
+            
+
+ <a href="javascript:void(0);" class="title" onclick="togglefrontendModules()">Learn frontend development</a> 
+<a href="https://youtu.be/MsnQ5uepIaE?si=6aB1qFkPnvOB3tTz" target="_blank"  <button style="font-size: smaller; cursor: pointer; background-color: #4CAF50; color: #fff; border: none; padding: 5px 10px; border-radius: 5px;">start </button>
+</a>
+
+ 
+<div id="frontend-modules" style="display: none; margin-top: 15px;">
+<h4>Course Modules:</h4>
+<ol>
+<li>Introduction to the Web & HTML</li>
+<li>Advanced HTML Forms & Accessibility</li>
+<li>CSS Styling & Layout Techniques</li>
+<li>Responsive Design with Media Queries</li>
+<li>JavaScript Programming Basics</li>
+<li>DOM Manipulation & Events</li>
+<li>Bootstrap Framework for UI</li>
+<li>Introduction to React</li>
+<li>Git & GitHub Essentials</li>
+<li>Final Project: Build and Deploy Your Own Website</li>
+</ol>
+</div>
+<script>
+function togglefrontendModules() {
+var section = document.getElementById("frontend-modules");
+section.style.display = section.style.display === "none" ? "block" : "none";
+}
+</script>
+
+            <div class="info">
+                <h3> <i class="far fa-clock"></i> 2 hours </h3>
+                <h3> <i class="fas fa-book"></i> 10 modules </h3>
+            </div>
+        </div>
+    </div>
+
+  <div class="box">
+        <img src="images/datastructures.jpg" alt="">
+                <div class="content">
+           
+            
+           <a href="javascript:void(0);" class="title" onclick="toggleDataStructuresModules()">Learn DataStructures</a> 
+<a href="https://youtu.be/CBYHwZcbD-s?si=HksMDWNOisubM6CK" target="_blank">  <button style="font-size: smaller; cursor: pointer; background-color: #4CAF50; color: #fff; border: none; padding: 5px 10px; border-radius: 5px;">start </button>
+</a>
+
+
+<div id="DataStructures-modules" style="display: none; margin-top: 15px;">
+  <h4>Course Modules:</h4>
+  <ol>
+    <li>Introduction to Back-End Development</li>
+    <li>Server-Side Programming with Node.js</li>
+    <li>Working with Express.js Framework</li>
+    <li>Database Design with MongoDB</li>
+    <li>RESTful APIs: Building and Using</li>
+    <li>User Authentication & Authorization (JWT, OAuth)</li>
+    <li>Data Validation and Security</li>
+    <li>CRUD Operations & MVC Pattern</li>
+    <li>Deployment to Heroku/Vercel</li>
+    <li>Final Project: Full-Stack Web Application</li>
+  </ol>
+</div>
+<script>
+  function toggleDataStructuresModules() {
+    var section = document.getElementById("DataStructures-modules");
+    section.style.display = section.style.display === "none" ? "block" : "none";
+  }
+</script>
+
+            <div class="info">
+                <h3> <i class="far fa-clock"></i> 2 hours </h3>
+                <h3> <i class="fas fa-book"></i> 10 modules </h3>
+            </div>
+        </div>
+    </div>
+
+    <div class="box">
+        <img src="images/php.jpg" alt="">
+               <div class="content">
+           
+<a href="javascript:void(0);" class="title" onclick="togglePhpModules()">Learn PHP</a>
+<a href="https://youtu.be/OK_JCtrrv-c?si=vxDBdj8Xlp9YoAV7" target="_blank"  <button style="font-size: smaller; cursor: pointer; background-color: #4CAF50; color: #fff; border: none; padding: 5px 10px; border-radius: 5px;">start </button></a>
+
+
+<div id="php-modules" style="display: none; margin-top: 15px;">
+  <h4>Course Modules:</h4>
+  <ol>
+    <li>Introduction to PHP & Web Servers</li>
+    <li>Variables, Data Types & Operators</li>
+    <li>Control Structures & Functions</li>
+    <li>Working with Forms & User Input</li>
+    <li>Sessions and Cookies</li>
+    <li>MySQL Database Integration with PHP</li>
+    <li>CRUD Operations (Create, Read, Update, Delete)</li>
+    <li>File Handling & Uploads</li>
+    <li>Error Handling & Security Best Practices</li>
+    <li>Final Project: Build a Dynamic Web Application</li>
+  </ol>
+</div>
+<script>
+  function togglePhpModules() {
+    var section = document.getElementById("php-modules");
+    section.style.display = section.style.display === "none" ? "block" : "none";
+  }
+</script>
+
+
+            <div class="info">
+                <h3> <i class="far fa-clock"></i> 2 hours </h3>
+                 <h3> <i class="fas fa-book"></i> 10 modules </h3>
+            </div>
+        </div>
+
+    </div>
+    <div class="box">
+        <img src="images/react and nodejs.jpg" alt="">
+               <div class="content">
+           
+           <a href="javascript:void(0);" class="title" onclick="toggleReactNodeModules()">Learn React and Node.js</a>
+<a href="https://youtu.be/x4rFhThSX04?si=o9s_QlzZDxF_aZ-K" target="_blank" <button style="font-size: smaller; cursor: pointer; background-color: #4CAF50; color: #fff; border: none; padding: 5px 10px; border-radius: 5px;">start </button></a>
+
+
+
+<div id="react-node-modules" style="display: none; margin-top: 15px;">
+  <h4>Course Modules:</h4>
+  <ol>
+    <li>Introduction to JavaScript Ecosystem</li>
+    <li>Setting Up Development Environment</li>
+    <li>React.js Fundamentals (JSX, Components, Props)</li>
+    <li>State Management & Hooks in React</li>
+    <li>Routing with React Router</li>
+    <li>Backend with Node.js & Express.js</li>
+    <li>MongoDB & Mongoose Integration</li>
+    <li>Building REST APIs with Express</li>
+    <li>Authentication & Authorization (JWT)</li>
+    <li>Full Stack Project: MERN Application</li>
+  </ol>
+</div>
+<script>
+  function toggleReactNodeModules() {
+    var section = document.getElementById("react-node-modules");
+    section.style.display = section.style.display === "none" ? "block" : "none";
+  }
+</script>
+
+  <div class="info">
+                <h3> <i class="far fa-clock"></i> 2 hours </h3>
+                
+                <h3> <i class="fas fa-book"></i> 10 modules </h3>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="box">
+        <img src="images/cyber.jpg" alt="">
+               <div class="content">
+         
+
+<a href="javascript:void(0);" class="title" onclick="togglecybersecurityModules()">Learn cyber security</a> 
+<a href="https://www.youtube.com/live/V_y166E0fiQ?si=ABYlMmqiXCer-5b2" target="_blank"> <button style="font-size: smaller; cursor: pointer; background-color: #4CAF50; color: #fff; border: none; padding: 5px 10px; border-radius: 5px;">start </button></a>
+
+
+
+
+
+<div id="cyber-security-modules" style="display: none; margin-top: 15px;">
+  <h4>Course Modules:</h4>
+  <ol>
+    <li>Introduction to Cyber Security</li>
+    <li>Network Fundamentals and Protocols</li>
+    <li>Threats and Vulnerabilities</li>
+    <li>Cryptography and Encryption</li>
+    <li>Firewalls and Intrusion Detection Systems</li>
+    <li>Secure Web Applications</li>
+    <li>Penetration Testing and Vulnerability Assessment</li>
+    <li>Incident Response and Disaster Recovery</li>
+    <li>Compliance and Regulatory Frameworks</li>
+    <li>Cloud Security and Virtualization</li>
+  </ol>
+</div>
+
+<script>
+  function togglecybersecurityModules() {
+  var section = document.getElementById("cyber-security-modules");
+    section.style.display = section.style.display === "none" ? "block" : "none";
+  }
+</script>
+
+
+            
+            <div class="info">
+                <h3> <i class="far fa-clock"></i> 2.5 hours </h3>
+                <h3> <i class="fas fa-book"></i> 10 modules </h3>
+            </div>
+        </div>
+    </div>
+
+    <div class="box">
+        <img src="images/ai.jpg" alt="">
+        
+        <div class="content">
+           
+           <a href="javascript:void(0);" class="title" onclick="toggleArtificialIntelligenceModules()">Learn Artificial Intelligence</a>
+<a href="https://www.youtube.com/live/C4iBu-PHWII?si=5ryd7z4uMoDT2uP3"target="_blank">
+  <button style="font-size: smaller; cursor: pointer; background-color: #4CAF50; color: #fff; border: none; padding: 5px 10px; border-radius: 5px;">Start</button>
+</a>
+<div id="artificial-intelligence-modules" style="display: none; margin-top: 15px;">
+  <h4>Course Modules:</h4>
+  <ol>
+    <li>Introduction to Artificial Intelligence</li>
+    <li>Machine Learning Fundamentals</li>
+    <li>Supervised Learning: Regression and Classification</li>
+    <li>Unsupervised Learning: Clustering and Dimensionality Reduction</li>
+    <li>Deep Learning: Neural Networks and CNNs</li>
+    <li>Natural Language Processing (NLP)</li>
+    <li>Computer Vision and Image Processing</li>
+    <li>Reinforcement Learning and Robotics</li>
+    <li>AI Ethics and Bias</li>
+    <li>AI Applications and Real-World Use Cases</li>
+  </ol>
+</div>
+
+<script>
+  function toggleArtificialIntelligenceModules() {
+    var section = document.getElementById("artificial-intelligence-modules");
+    section.style.display = section.style.display === "none" ? "block" : "none";
+  }
+</script>
+            <div class="info">
+                <h3> <i class="far fa-clock"></i> 3 hours </h3>
+                 <h3> <i class="fas fa-book"></i> 21 modules </h3>
+            </div>
+        </div>
+    </div>
+
+    <div class="box">
+        <img src="images/java.jpg" alt="">
+                <div class="content">
+            
+           <a href="javascript:void(0);" class="title" onclick="toggleJavaModules()">Learn Java Development</a>
+<a href="https://www.youtube.com/live/6LXaZr4TdQs?si=0CCd3lA_bQxal-Ex" target="_blank"<button style="font-size: smaller; cursor: pointer; background-color: #4CAF50; color: #fff; border: none; padding: 5px 10px; border-radius: 5px;">start </button></a>
+
+
+
+<div id="java-modules" style="display: none; margin-left: 15px;">
+  <h4>Course Modules:</h4>
+  <ol>
+    <li>Introduction to Java & OOP Concepts</li>
+    <li>Java Syntax, Variables & Data Types</li>
+    <li>Control Statements & Loops</li>
+    <li>Classes, Objects & Methods</li>
+    <li>Inheritance, Polymorphism & Abstraction</li>
+    <li>Exception Handling & File I/O</li>
+    <li>Collections Framework (List, Set, Map)</li>
+    <li>Multithreading & Concurrency</li>
+    <li>JDBC & MySQL Database Integration</li>
+    <li>Mini Project: Build a Console-based Java Application</li>
+  </ol>
+</div>
+
+<script>
+  function toggleJavaModules() {
+    var section = document.getElementById("java-modules");
+    section.style.display = section.style.display === "none" ? "block" : "none";
+  }
+</script>
+
+                       <div class="info">
+                <h3> <i class="far fa-clock"></i> 2 hours </h3>
+                <h3> <i class="fas fa-book"></i> 10 modules </h3>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="box">
+        <img src="images/c++.jpg" alt="">
+                <div class="content">
+          
+<a href="javascript:void(0);" class="title" onclick="toggleCppModules()">Learn OOPs Through C++</a>
+<a href="https://youtu.be/wN0x9eZLix4?si=YA_q3yc06ofBUL1A" target="_blank"<button style="font-size: smaller; cursor: pointer; background-color: #4CAF50; color: #fff; border: none; padding: 5px 10px; border-radius: 5px;">start </button></a>
+
+<div id="cpp-modules" style="display: none; margin-top: 15px;">
+  <h4>Course Modules:</h4>
+  <ol>
+    <li>Introduction to C++ and Programming Basics</li>
+    <li>Variables, Data Types, and Operators</li>
+    <li>Control Structures and Functions</li>
+    <li>Object-Oriented Programming Concepts</li>
+    <li>Classes and Objects in C++</li>
+    <li>Constructors and Destructors</li>
+    <li>Inheritance and Polymorphism</li>
+    <li>Encapsulation and Abstraction</li>
+    <li>Operator Overloading and Templates</li>
+    <li>Mini Project: Object-Oriented Application in C++</li>
+  </ol>
+</div>
+<script>
+  function toggleCppModules() {
+    var section = document.getElementById("cpp-modules");
+    section.style.display = section.style.display === "none" ? "block" : "none";
+  }
+</script>
+
+           
+                      <div class="info">
+                <h3> <i class="far fa-clock"></i> 3 hours </h3>
+                <h3> <i class="fas fa-book"></i> 10 modules </h3>
+            </div>
+        </div>
+    </div>
+    <div class="box">
+        <img src="images/fullstack.jpg" alt="">
+               <div class="content">
+            
+             <a href="javascript:void(0);" class="title" onclick="toggleWebDevModules()">Learn Full Stack Web Development</a>
+<a href="https://youtu.be/ZxKM3DCV2kE?si=8qsYWZ1gO0KRYLiW" target="_blank"<button style="font-size: smaller; cursor: pointer; background-color: #4CAF50; color: #fff; border: none; padding: 5px 10px; border-radius: 5px;">start </button></a>
+
+
+  <!-- Course Modules for Full Stack Web Development -->
+  <div id="web-dev-modules" style="display: none; margin-top: 15px;">
+
+    <h4>Course Modules:</h4>
+    <ol>
+      <li>Introduction to Web Development</li>
+      <li>HTML5, CSS3 & JavaScript Basics</li>
+      <li>Frontend Frameworks (React, Vue, etc.)</li>
+      <li>Responsive Web Design (Media Queries, Flexbox, Grid)</li>
+      <li>Backend Development with Node.js & Express</li>
+      <li>Database Integration with MongoDB or SQL</li>
+      <li>RESTful APIs & Web Services</li>
+      <li>Authentication & Authorization (JWT, OAuth)</li>
+      <li>Full Stack Project: Building a Real-world Application</li>
+      <li>Deployment & Hosting (Heroku, Netlify, etc.)</li>
+    </ol>
+  </div>
+ <script>
+    // Function to toggle the visibility of the Full Stack Web Development course modules
+    function toggleWebDevModules() {
+      var section = document.getElementById("web-dev-modules");
+      section.style.display = section.style.display === "none" ? "block" : "none";
+  }
+</script>
+
+
+            <div class="info">
+                <h3> <i class="far fa-clock"></i> 3 hours </h3>
+               <h3> <i class="fas fa-book"></i> 10 modules </h3>
+            </div>
+        </div>
+    </div>
+ <div class="box">
+        <img src="images/symbol1.jpg" alt="">
+                <div class="content">
+           
+           <a href="javascript:void(0);" class="title" onclick="toggleCSharpModules()">Learn c# language</a>
+<a href="https://youtu.be/gfkTfcpWqAY?si=xiOr67uINhlRiQZq" target="_blank"><button style="font-size: smaller; cursor: pointer; background-color: #4CAF50; color: #fff; border: none; padding: 5px 10px; border-radius: 5px;">start </button></a>
+
+
+
+<div id="c-sharp-modules" style="display: none; margin-left: 15px;">
+  <h4>Course Modules:</h4>
+  <ol>
+ <li>C# Basics</li>
+<li>Control Flow Statements</li>
+<li>Functions and OOPs Concepts</li>
+<li>Exception Handling</li>
+<li>Events and Delegates</li>
+<li>Collections and Generics</li>
+<li>Multithreading and Parallel Programming</li>
+<li>File Handling</li>
+<li>Asynchronous Programming</li>
+<li>Advanced C# Topics</li>
+  </ol>
+</div>
+
+<script>
+  function toggleCSharpModules() {
+    var section = document.getElementById("c-sharp-modules");
+    section.style.display = section.style.display === "none" ? "block" : "none";
+  }
+</script>
+
+                       <div class="info">
+                <h3> <i class="far fa-clock"></i> 2 hours </h3>
+                <h3> <i class="fas fa-book"></i> 10 modules </h3>
+            </div>
+        </div>
+    </div>
+
+<div class="box">
+    <img src="images/python.jpg" alt="">
+    <div class="content">
+        
+        <a href="javascript:void(0);" class="title" onclick="togglePythonModules()">Learn Python Programming</a>
+        <a href="https://youtu.be/ix9cRaBkVe0?si=Vmm67z13evfMlDZz" target="_blank">
+            <button style="font-size: smaller; cursor: pointer; background-color: #4CAF50; color: #fff; border: none; padding: 5px 10px; border-radius: 5px;">Start</button>
+        </a>
+
+        <!-- Course Modules for Python Programming -->
+        <div id="python-modules" style="display: none; margin-top: 15px;">
+            <h4>Course Modules:</h4>
+            <ol>
+                <li>Introduction to Python</li>
+                <li>Variables, Data Types, and Operators</li>
+                <li>Control Structures (if-else, loops, etc.)</li>
+                <li>Functions and Modules</li>
+                <li>File Input/Output and Persistence</li>
+                <li>Object-Oriented Programming (Classes, Objects, etc.)</li>
+                <li>Exception Handling and Debugging</li>
+                <li>Working with Data (Lists, Tuples, Dictionaries, etc.)</li>
+                <li>Introduction to Machine Learning with Python</li>
+                <li>Project: Building a Real-world Application with Python</li>
+            </ol>
+        </div>
+
+        <script>
+            // Function to toggle the visibility of the Python course modules
+            function togglePythonModules() {
+                var section = document.getElementById("python-modules");
+                section.style.display = section.style.display === "none" ? "block" : "none";
+            }
+        </script>
+
+        <div class="info">
+            <h3> <i class="far fa-clock"></i> 4 hours </h3>
+            <h3> <i class="fas fa-book"></i> 12 modules </h3>
+        </div>
+    </div>
+</div>
+<div class="box">
+    <img src="images/data-science.jpg" alt="">
+    <div class="content">
+        
+        <a href="javascript:void(0);" class="title" onclick="toggleDataScienceModules()">Learn Data Science</a>
+        <a href="https://youtu.be/ua-CiDNNj30?si=T1UtFgqgX643_qCh" target="_blank">
+            <button style="font-size: smaller; cursor: pointer; background-color: #4CAF50; color: #fff; border: none; padding: 5px 10px; border-radius: 5px;">Start</button>
+        </a>
+
+        <!-- Course Modules for Data Science -->
+        <div id="data-science-modules" style="display: none; margin-top: 15px;">
+            <h4>Course Modules:</h4>
+            <ol>
+                <li>Introduction to Data Science</li>
+                <li>Data Preprocessing and Cleaning</li>
+                <li>Data Visualization with Matplotlib and Seaborn</li>
+                <li>Machine Learning Fundamentals</li>
+                <li>Supervised Learning (Regression, Classification)</li>
+                <li>Unsupervised Learning (Clustering, Dimensionality Reduction)</li>
+                <li>Deep Learning with Neural Networks</li>
+                <li>Working with Data (Pandas, NumPy)</li>
+                <li>Project: Building a Real-world Data Science Application</li>
+                <li>Model Evaluation and Deployment</li>
+            </ol>
+        </div>
+
+        <script>
+            // Function to toggle the visibility of the Data Science course modules
+            function toggleDataScienceModules() {
+                var section = document.getElementById("data-science-modules");
+                section.style.display = section.style.display === "none" ? "block" : "none";
+            }
+        </script>
+
+        <div class="info">
+            <h3> <i class="far fa-clock"></i> 5 hours </h3>
+           <h3> <i class="fas fa-book"></i> 11 modules </h3>
+        </div>
+    </div>
+</div>
+</script>
+</section>
+<h1 class="heading">"Teaching Excellence" </h1>
+
+<section class="teacher" id="teacher">
+  <section class="team">
+  <h1 class="heading">Meet Our Expert Teachers</h1>
+  <div class="team-container">
+    <div class="team-member">
+      <img src="images/teacher.jpg" alt="">
+      <h2>John Doe</h2>
+      <p>proffesor in java</p>
+      <p>With over 10 years of experience in education.</p>
+      </div>
+    <div class="team-member">
+      <img src="images/teacher1.jpg" alt="">
+      <h2>Jane Smith</h2>
+      <p>proffesor in data structers</p>
+          </div>
+    <!-- Add more team members here -->
+  </div>
+</section>
+
+
+
+
+
+</section>
+
+<!-- teacher section ends -->
+
+<!-- contact section starts  -->
+
+<section class="contact" id="contact">
+
+<h1 class="heading">contact us</h1>
+
+<div class="row">
+
+    <form action="">
+        <input type="text" placeholder="full name" class="box">
+        <input type="email" placeholder="your email" class="box">
+        <input type="password" placeholder="your password" class="box">
+        <input type="number" placeholder="your number" class="box">
+        <textarea name="" id="" cols="30" rows="10" class="box address" placeholder="your address"></textarea>
+       <input type="submit" class="btn" value="Send Now" onclick="alert('Successfully sent!')">
+    </form>
+
+    <div class="image">
+        <img src="images/contact-img.png" alt="">
+    </div>
+
+</div>
+
+</section>
+
+<!-- contact section ends -->
+
+<!-- footer section starts  -->
+
+<div class="footer">
+
+    <div class="box-container">
+
+        <div class="box">
+            <h3>branch locations</h3>
+            <a href="#">bangladesh</a>
+            <a href="#">UK</a>
+            <a href="#">canada</a>
+            <a href="#">USA</a>
+        </div>
+
+        <div class="box">
+            <h3>quick links</h3>
+            <a href="#">home</a>
+            <a href="#about">about</a>
+            <a href="#course">course</a>
+            <a href="#teachers">teachers</a>
+            <a href="#contact">contact</a>
+        </div>
+
+        <div class="box">
+            <h3>contact info</h3>
+            <p> <i class="fas fa-map-marker-alt"></i> sylhet, bangladesh. </p>
+            <p> <i class="fas fa-envelope"></i> priyasharma09@gmail.com </p>
+            <p> <i class="fas fa-phone"></i> +8801688238801 </p>
+        </div>
+
+    </div>
+
+    <h1 class="credit">created by <a href="#"> OUR TEAM </a> all rights reserved. </h1>
+
+</div>
+
+<!-- footer section ends -->
+
+
+<!-- jquery cdn link  -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+<!-- custom js file link  -->
+<script src="js/script.js"></script>
+
+</body>
+</html>
